@@ -1,0 +1,26 @@
+{
+	"servers": {
+		"mcp_png_app_custom": {
+			"url": "http://localhost:3001/mcp",
+			"type": "http"
+		},
+		"mcp_png_app_custom_stdio": {
+			"command": "py",
+			"args": [
+				"mcp_server.py",
+				"--stdio"
+			]
+		},
+		"basic-vanillajs": {
+			"command": "npx",
+			"args": [
+				"-y",
+				"--silent",
+				"--registry=https://registry.npmjs.org/",
+				"@modelcontextprotocol/server-basic-vanillajs",
+				"--stdio"
+			]
+		}
+	},
+	"inputs": []
+}
