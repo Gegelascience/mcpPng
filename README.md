@@ -1,12 +1,18 @@
 # MCP App PNG Generator
 
-Run the MCP server that exposes a tool to generate PNGs using the existing `PngGenerator` package.
+Run the MCP server that exposes a tool to generate PNGs and showing preview
+
+![example of rendering on VS code Copilot Chat.](/assets/example_rendering.png)
+
+
+## Installation
 
 Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
+
 
 Run server:
 
